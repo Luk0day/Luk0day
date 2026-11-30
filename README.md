@@ -20,7 +20,6 @@ Gosto de colocar as coisas para rodar de verdade. Infraestrutura, deploy, redes 
 
 ```ts
 const lucas = {
-  startup:   "Kyu Corp",
   formacao:  ["ADS @ IFPE", "Mestrado em Informática Aplicada @ PPGIA/UFRPE"],
   foco:      ["DevOps", "Infraestrutura", "Cibersegurança", "IoT"],
   agora:     ["Detecção de intrusão com ML no PET", "Trilha DevOps na APONTI Academy"],
