@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=4C6FFF&center=true&vCenter=true&width=600&lines=CEO+e+cofundador+da+Kyu+Corp+%F0%9F%9A%80;Estudante+de+ADS+no+IFPE+%F0%9F%8E%93;Aprovado+no+mestrado+do+PPGIA%2FUFRPE+%F0%9F%94%AC;Apaixonado+por+homelab+e+self-hosting+%F0%9F%8F%A0)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=4C6FFF&center=true&vCenter=true&width=600&lines=CEO+e+cofundador+da+Kyu+Corp;Estudante+de+ADS+no+IFPE;Apaixonado+por+homelab+e+self-hosting;DevOps+%E2%80%A2+Infra+%E2%80%A2+Seguran%C3%A7a)](https://git.io/typing-svg)
 
 <a href="https://www.linkedin.com/in/lucas-lins-135866306/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:lucaslins241@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -113,4 +113,9 @@ const lucas = {
   <img width="70%" src="https://streak-stats.demolab.com?user=Luk0day&locale=pt_BR&background=0d1117&ring=4C6FFF&fire=4C6FFF&currStreakLabel=4C6FFF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e3b6f&hide_border=true"/>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C6FFF,100:000080&height=120&section=footer"/>
+<br>
+
+<div align="center">
+  <img width="100%" src="./assets/city-night.svg" alt="Cidade pixel art à noite"/>
+  <sub>Valeu pela visita!</sub>
+</div>
