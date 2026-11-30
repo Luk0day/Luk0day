@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=4C6FFF&center=true&vCenter=true&width=600&lines=Cofundador+da+Kyu+Corp;Estudante+de+ADS+no+IFPE;Apaixonado+por+homelab+e+self-hosting;DevOps+%E2%80%A2+Infra+%E2%80%A2+Seguran%C3%A7a)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=4C6FFF&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+no+IFPE;Apaixonado+por+homelab+e+self-hosting;DevOps+%E2%80%A2+Infra+%E2%80%A2+Seguran%C3%A7a)](https://git.io/typing-svg)
 
 <a href="https://www.linkedin.com/in/lucas-lins-135866306/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:lucaslins241@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -20,7 +20,7 @@ Gosto de colocar as coisas para rodar de verdade. Infraestrutura, deploy, redes 
 
 ```ts
 const lucas = {
-  cargo:     "Cofundador @ Kyu Corp",
+  startup:   "Kyu Corp",
   formacao:  ["ADS @ IFPE", "Mestrado em Informática Aplicada @ PPGIA/UFRPE"],
   foco:      ["DevOps", "Infraestrutura", "Cibersegurança", "IoT"],
   agora:     ["Detecção de intrusão com ML no PET", "Trilha DevOps na APONTI Academy"],
