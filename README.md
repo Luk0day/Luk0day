@@ -1,88 +1,116 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000080&height=120&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000080,100:4C6FFF&height=220&section=header&text=Lucas%20Lins&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DevOps%20%E2%80%A2%20Infraestrutura%20%E2%80%A2%20Seguran%C3%A7a%20%E2%80%A2%20IoT&descAlignY=58&descSize=20"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=4C6FFF&size=32&center=true&vCenter=true&width=900&lines=Olá!+Eu+sou+o+Lucas+Lins+👋;Estudante+de+ADS+no+IFPE+Palmares;CEO+e+cofundador+da+Kyu+Technologies;DevOps+•+Infra+•+Segurança+•+IoT)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=4C6FFF&center=true&vCenter=true&width=600&lines=CEO+e+cofundador+da+Kyu+Corp+%F0%9F%9A%80;Estudante+de+ADS+no+IFPE+%F0%9F%8E%93;Aprovado+no+mestrado+do+PPGIA%2FUFRPE+%F0%9F%94%AC;Apaixonado+por+homelab+e+self-hosting+%F0%9F%8F%A0)](https://git.io/typing-svg)
+
+<a href="https://www.linkedin.com/in/lucas-lins-135866306/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:lucaslins241@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://instagram.com/lucasglins"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://github.com/KyuCorporation"><img src="https://img.shields.io/badge/Kyu_Corp-000080?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=Luk0day&color=4C6FFF&style=for-the-badge&label=VISITAS"/>
 
 </div>
 
-## 🧑‍💻 Sobre mim
+<br>
 
-Sou de **Ribeirão (PE)** e estudo **Análise e Desenvolvimento de Sistemas no IFPE – Campus Palmares** (formatura prevista para dez/2026). Gosto de colocar as coisas para rodar de verdade: infraestrutura, deploy, redes e segurança são onde me sinto em casa.
+## 👨‍💻 Sobre mim
 
-- 🚀 **CEO e cofundador da [Kyu Technologies](https://github.com/kyutechnologies)**, startup de TravelTech criada por seis estudantes de ADS
-- 🎓 Aprovado no **Mestrado em Informática Aplicada (PPGIA/UFRPE)**, turma 2027.1
-- 🛠️ Na **Formação Acelerada em Programação (APONTI Academy)**, trilha **DevOps**
-- 🔐 Pesquisando **detecção de intrusão com Machine Learning** no PET (Suricata + ML)
-- 🏠 Mantenho um **homelab com Proxmox** onde testo tudo antes de levar para produção
-- 🧑‍🏫 Monitor de **Análise e Projeto de Sistemas (UML)** no IFPE
+Gosto de colocar as coisas para rodar de verdade. Infraestrutura, deploy, redes e segurança são onde me sinto em casa, e quase tudo que aprendo passa primeiro pelo meu homelab.
 
-## 🌟 Projetos em destaque
+```ts
+const lucas = {
+  cargo:     "CEO & cofundador @ Kyu Corp",
+  formacao:  ["ADS @ IFPE", "Mestrado em Informática Aplicada @ PPGIA/UFRPE"],
+  foco:      ["DevOps", "Infraestrutura", "Cibersegurança", "IoT"],
+  agora:     ["Detecção de intrusão com ML no PET", "Trilha DevOps na APONTI Academy"],
+  monitoria: "Análise e Projeto de Sistemas no IFPE",
+  homelab:   "Proxmox + containers LXC rodando 24/7",
+};
+```
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| **[KYR – Know Your Route](https://github.com/kyutechnologies)** | Plataforma que conecta turistas a empresas de turismo, com roteiros gerados por IA e geolocalização. Artigo no 23º Latinoware. | Spring Boot · Next.js · FastAPI · PostgreSQL/PostGIS · Docker |
-| **[Achados e Perdidos do Campus](https://github.com/Luk0day/Objetos-perdidos)** | Bot de WhatsApp com Gemini que cataloga objetos perdidos, com catálogo web. | Gemini · Vercel |
-| **PET IDS** | Detecção de intrusão em tráfego de rede combinando regras do Suricata e modelos de ML. | Python · Suricata · Docker |
-| **IrrigaSmart** | Vaso inteligente com irrigação autônoma e dashboard local. Artigo submetido ao CONNEPI. | ESP32 · C++ · IoT |
-| **Homelab** | Servidor Proxmox com containers LXC: DNS próprio, proxy reverso, automações com n8n, backups e monitoramento. | Proxmox · LXC · Tailscale · n8n |
+<br>
+
+## 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🧭 <a href="https://github.com/KyuCorporation/KYR">KYR</a></h3>
+      Plataforma da Kyu Corp que conecta turistas a empresas de turismo, com roteiros gerados por IA e geolocalização. Artigo no 23º Latinoware.
+      <br><br>
+      <img src="https://img.shields.io/badge/Spring_Boot-0d1117?style=flat-square&logo=springboot&logoColor=6DB33F"/>
+      <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚓ <a href="https://github.com/KyuCorporation/Lastro">Lastro</a></h3>
+      Radar de risco de fornecedores da Kyu Corp, com recibo auditável.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔎 <a href="https://github.com/Luk0day/Objetos-perdidos">Achados e Perdidos</a></h3>
+      Bot de WhatsApp com Gemini que cataloga objetos perdidos no campus, com catálogo web.
+      <br><br>
+      <img src="https://img.shields.io/badge/Gemini-0d1117?style=flat-square&logo=googlegemini&logoColor=8E75B2"/>
+      <img src="https://img.shields.io/badge/WhatsApp-0d1117?style=flat-square&logo=whatsapp&logoColor=25D366"/>
+      <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🛡️ PET IDS</h3>
+      Detecção de intrusão em tráfego de rede, unindo regras do Suricata e modelos de Machine Learning.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB"/>
+      <img src="https://img.shields.io/badge/Suricata-0d1117?style=flat-square&logo=wireshark&logoColor=EF3B2D"/>
+      <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌱 IrrigaSmart</h3>
+      Vaso inteligente com irrigação autônoma e dashboard local. Artigo submetido ao CONNEPI.
+      <br><br>
+      <img src="https://img.shields.io/badge/ESP32-0d1117?style=flat-square&logo=espressif&logoColor=E7352C"/>
+      <img src="https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=00599C"/>
+      <img src="https://img.shields.io/badge/IoT-0d1117?style=flat-square&logo=homeassistant&logoColor=41BDF5"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏠 Homelab</h3>
+      Servidor Proxmox com DNS próprio, proxy reverso, automações com n8n, backups e monitoramento.
+      <br><br>
+      <img src="https://img.shields.io/badge/Proxmox-0d1117?style=flat-square&logo=proxmox&logoColor=E57000"/>
+      <img src="https://img.shields.io/badge/Tailscale-0d1117?style=flat-square&logo=tailscale&logoColor=white"/>
+      <img src="https://img.shields.io/badge/n8n-0d1117?style=flat-square&logo=n8n&logoColor=EA4B71"/>
+    </td>
+  </tr>
+</table>
+
+<br>
 
 ## 🧰 Tecnologias
 
-**Linguagens**<br>
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Dart](https://img.shields.io/badge/Dart-0d1117?style=for-the-badge&logo=dart&logoColor=0175C2)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-
-**Back-end, Front-end & Mobile**<br>
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0d1117?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-0d1117?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=02569B)
-
-**Dados**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Redis](https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=DC382D)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-
-**DevOps, Infra & Segurança**<br>
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Nginx](https://img.shields.io/badge/Nginx-0d1117?style=for-the-badge&logo=nginx&logoColor=009639)
-![Proxmox](https://img.shields.io/badge/Proxmox-0d1117?style=for-the-badge&logo=proxmox&logoColor=E57000)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Tailscale](https://img.shields.io/badge/Tailscale-0d1117?style=for-the-badge&logo=tailscale&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-
-**IoT & IA**<br>
-![ESP32](https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=E7352C)
-![Arduino](https://img.shields.io/badge/Arduino-0d1117?style=for-the-badge&logo=arduino&logoColor=00878F)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![Jupyter](https://img.shields.io/badge/Jupyter-0d1117?style=for-the-badge&logo=jupyter&logoColor=F37626)
-
-## 📊 Estatísticas
-
 <div align="center">
-  <img height="170px" src="https://github-readme-stats.vercel.app/api?username=Luk0day&show_icons=true&count_private=true&hide_border=true&title_color=4C6FFF&icon_color=4C6FFF&text_color=FFFFFF&bg_color=0d1117" alt="Estatísticas do GitHub de Lucas Lins" />
-  <img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luk0day&layout=compact&hide_border=true&title_color=4C6FFF&text_color=FFFFFF&bg_color=0d1117" alt="Linguagens mais usadas" />
+
+**Linguagens & Frameworks**<br><br>
+<img src="https://skillicons.dev/icons?i=java,py,ts,js,dart,cpp,spring,fastapi,django,nextjs,vue,flutter,tailwind&perline=13"/>
+
+<br><br>
+
+**Dados, Infra & Ferramentas**<br><br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,firebase,docker,linux,nginx,cloudflare,githubactions,arduino,sklearn,latex&perline=13"/>
+
 </div>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Luk0day&bg_color=0d1117&color=4C6FFF&line=1e3b6f&point=ffffff&area=true&hide_border=true" alt="Gráfico de atividade" />
-</div>
+<br>
 
-## 📫 Contato
+## 📊 GitHub
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/lucas-lins-135866306/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:lucaslins241@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://instagram.com/lucasglins" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <img height="165px" src="https://github-readme-stats.vercel.app/api?username=Luk0day&show_icons=true&count_private=true&bg_color=0d1117&title_color=4C6FFF&icon_color=4C6FFF&text_color=c9d1d9&hide_border=true&locale=pt-br"/>
+  <img height="165px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luk0day&layout=compact&langs_count=8&bg_color=0d1117&title_color=4C6FFF&text_color=c9d1d9&hide_border=true&locale=pt-br"/>
+  <br>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Luk0day&locale=pt_BR&background=0d1117&ring=4C6FFF&fire=4C6FFF&currStreakLabel=4C6FFF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e3b6f&hide_border=true"/>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000080&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C6FFF,100:000080&height=120&section=footer"/>
