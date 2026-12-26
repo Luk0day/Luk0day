@@ -1,8 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000080,100:4C6FFF&height=220&section=header&text=Lucas%20Lins&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DevOps%20%E2%80%A2%20Infraestrutura%20%E2%80%A2%20Seguran%C3%A7a%20%E2%80%A2%20IoT&descAlignY=58&descSize=20"/>
+<img width="100%" src="./assets/homelab.gif" alt="Lucas Lins: DevOps, Infra, Segurança e IoT. Quarto em pixel art com rack, monitores, vaso inteligente e um rato roendo o cabo de rede"/>
 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=4C6FFF&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+no+IFPE;Apaixonado+por+homelab+e+self-hosting;DevOps+%E2%80%A2+Infra+%E2%80%A2+Seguran%C3%A7a)](https://git.io/typing-svg)
 
 <a href="https://www.linkedin.com/in/lucas-lins-135866306/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:lucaslins241@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -32,10 +30,13 @@ const lucas = {
 
 ## 🚀 Projetos em destaque
 
+Cada projeto é um objeto do quarto lá em cima.
+
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🧭 <a href="https://github.com/KyuCorporation/KYR">KYR</a></h3>
+      <img width="100%" src="./assets/card-kyr.gif" alt="Mapa com a rota do KYR"/>
+      <h3><a href="https://github.com/KyuCorporation/KYR">KYR</a></h3>
       Plataforma da Kyu Corp que conecta turistas a empresas de turismo, com roteiros gerados por IA e geolocalização. Artigo no 23º Latinoware.
       <br><br>
       <img src="https://img.shields.io/badge/Spring_Boot-0d1117?style=flat-square&logo=springboot&logoColor=6DB33F"/>
@@ -43,13 +44,15 @@ const lucas = {
       <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688"/>
     </td>
     <td width="33%" valign="top">
-      <h3>⚓ <a href="https://github.com/KyuCorporation/Lastro">Lastro</a></h3>
+      <img width="100%" src="./assets/card-lastro.gif" alt="Radar de risco do Lastro"/>
+      <h3><a href="https://github.com/KyuCorporation/Lastro">Lastro</a></h3>
       Radar de risco de fornecedores da Kyu Corp, com recibo auditável.
       <br><br>
       <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB"/>
     </td>
     <td width="33%" valign="top">
-      <h3>🔎 <a href="https://github.com/Luk0day/Objetos-perdidos">Achados e Perdidos</a></h3>
+      <img width="100%" src="./assets/card-achados.gif" alt="Caixa de achados e perdidos"/>
+      <h3><a href="https://github.com/Luk0day/Objetos-perdidos">Achados e Perdidos</a></h3>
       Bot de WhatsApp com Gemini que cataloga objetos perdidos no campus, com catálogo web.
       <br><br>
       <img src="https://img.shields.io/badge/Gemini-0d1117?style=flat-square&logo=googlegemini&logoColor=8E75B2"/>
@@ -59,7 +62,8 @@ const lucas = {
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3>🛡️ PET IDS</h3>
+      <img width="100%" src="./assets/card-ids.gif" alt="Monitor do IDS"/>
+      <h3>PET IDS</h3>
       Detecção de intrusão em tráfego de rede, unindo regras do Suricata e modelos de Machine Learning.
       <br><br>
       <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB"/>
@@ -67,7 +71,8 @@ const lucas = {
       <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED"/>
     </td>
     <td width="33%" valign="top">
-      <h3>🌱 IrrigaSmart</h3>
+      <img width="100%" src="./assets/card-irrigasmart.gif" alt="Vaso inteligente"/>
+      <h3>IrrigaSmart</h3>
       Vaso inteligente com irrigação autônoma e dashboard local. Artigo submetido ao CONNEPI.
       <br><br>
       <img src="https://img.shields.io/badge/ESP32-0d1117?style=flat-square&logo=espressif&logoColor=E7352C"/>
@@ -75,7 +80,8 @@ const lucas = {
       <img src="https://img.shields.io/badge/IoT-0d1117?style=flat-square&logo=homeassistant&logoColor=41BDF5"/>
     </td>
     <td width="33%" valign="top">
-      <h3>🏠 Homelab</h3>
+      <img width="100%" src="./assets/card-homelab.gif" alt="Rack do homelab"/>
+      <h3>Homelab</h3>
       Servidor Proxmox com DNS próprio, proxy reverso, automações com n8n, backups e monitoramento.
       <br><br>
       <img src="https://img.shields.io/badge/Proxmox-0d1117?style=flat-square&logo=proxmox&logoColor=E57000"/>
@@ -84,6 +90,12 @@ const lucas = {
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>🐀 E o rato?</b></summary>
+<br>
+Baseado em fatos reais: um rato roeu o cabo de rede da garagem e derrubou meu uplink para 100 Mbps. Agora ele aparece no IDS.
+</details>
 
 <br>
 
