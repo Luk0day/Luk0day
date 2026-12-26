@@ -2,11 +2,10 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/lucas-lins-135866306/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:lucaslins241@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://instagram.com/lucasglins"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://github.com/KyuCorporation"><img src="https://img.shields.io/badge/Kyu_Corp-000080?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=Luk0day&color=4C6FFF&style=for-the-badge&label=VISITAS"/>
+<a href="https://www.linkedin.com/in/lucas-lins-135866306/"><img height="44" src="./assets/btn-linkedin.gif" alt="LinkedIn"/></a>
+<a href="mailto:lucaslins241@gmail.com"><img height="44" src="./assets/btn-gmail.gif" alt="Gmail"/></a>
+<a href="https://instagram.com/lucasglins"><img height="44" src="./assets/btn-instagram.gif" alt="Instagram"/></a>
+<a href="https://github.com/KyuCorporation"><img height="44" src="./assets/btn-kyu.gif" alt="Kyu Corp no GitHub"/></a>
 
 </div>
 
