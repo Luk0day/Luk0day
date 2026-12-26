@@ -16,15 +16,7 @@
 
 Gosto de colocar as coisas para rodar de verdade. Infraestrutura, deploy, redes e segurança são onde me sinto em casa, e quase tudo que aprendo passa primeiro pelo meu homelab.
 
-```ts
-const lucas = {
-  formacao:  ["ADS @ IFPE", "Mestrado em Informática Aplicada @ PPGIA/UFRPE"],
-  foco:      ["DevOps", "Infraestrutura", "Cibersegurança", "IoT"],
-  agora:     ["Detecção de intrusão com ML no PET", "Trilha DevOps na APONTI Academy"],
-  monitoria: "Análise e Projeto de Sistemas no IFPE",
-  homelab:   "Proxmox + containers LXC rodando 24/7",
-};
-```
+<img width="100%" src="./assets/sobre-mim.gif" alt="Painel em pixel art. Formação: ADS no IFPE e Mestrado em Informática Aplicada no PPGIA/UFRPE. Foco: DevOps, Infraestrutura, Cibersegurança e IoT. Agora: detecção de intrusão com ML no PET e trilha DevOps na APONTI Academy. Monitoria: Análise e Projeto de Sistemas no IFPE. Homelab: Proxmox com containers LXC rodando 24/7."/>
 
 <br>
 
@@ -105,15 +97,6 @@ Baseado em fatos reais: um rato roeu o cabo de rede da garagem e derrubou meu up
 
 <br>
 
-## 📊 GitHub
+## 🏍️ Trajetória
 
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Luk0day&locale=pt_BR&background=0d1117&ring=4C6FFF&fire=4C6FFF&currStreakLabel=4C6FFF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e3b6f&hide_border=true"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img width="100%" src="./assets/city-night.svg" alt="Cidade pixel art à noite"/>
-  <sub>Valeu pela visita!</sub>
-</div>
+<img width="100%" src="./assets/trajetoria.gif" alt="Moto azul saindo do canavial e chegando no Recife. 2024: back-end com Django. 2025: Softex, redes e NOC. 2026: artigo do KYR no Latinoware e trilha DevOps na APONTI. 2027: mestrado no PPGIA/UFRPE. Valeu pela visita!"/>
