@@ -118,9 +118,10 @@ Baseado em fatos reais: um rato roeu o cabo de rede da garagem e derrubou meu up
 ## 📊 GitHub
 
 <div align="center">
-  <img height="165px" src="https://github-readme-stats.vercel.app/api?username=Luk0day&show_icons=true&count_private=true&bg_color=0d1117&title_color=4C6FFF&icon_color=4C6FFF&text_color=c9d1d9&hide_border=true&locale=pt-br"/>
-  <img height="165px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luk0day&layout=compact&langs_count=8&bg_color=0d1117&title_color=4C6FFF&text_color=c9d1d9&hide_border=true&locale=pt-br"/>
+  <img width="70%" src="./assets/linguagens.gif" alt="Linguagens mais usadas: TypeScript 36%, Java 34%, Python 11%, CSS 7%, JavaScript 4%, C++ 4%, HTML 2%, Outras 3%"/>
   <br>
+  <sub>Contado no código dos meus repositórios públicos em dez/2026</sub>
+  <br><br>
   <img width="70%" src="https://streak-stats.demolab.com?user=Luk0day&locale=pt_BR&background=0d1117&ring=4C6FFF&fire=4C6FFF&currStreakLabel=4C6FFF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e3b6f&hide_border=true"/>
 </div>
 
