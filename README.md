@@ -101,27 +101,13 @@ Baseado em fatos reais: um rato roeu o cabo de rede da garagem e derrubou meu up
 
 ## 🧰 Tecnologias
 
-<div align="center">
-
-**Linguagens & Frameworks**<br><br>
-<img src="https://skillicons.dev/icons?i=java,py,ts,js,dart,cpp,spring,fastapi,django,nextjs,vue,flutter,tailwind&perline=13"/>
-
-<br><br>
-
-**Dados, Infra & Ferramentas**<br><br>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,firebase,docker,linux,nginx,cloudflare,githubactions,arduino,sklearn,latex&perline=13"/>
-
-</div>
+<img width="100%" src="./assets/tecnologias.gif" alt="Porto em pixel art com um contêiner para cada tecnologia. Linguagens: Java, Python, TypeScript, JavaScript, Dart, C++ e LaTeX. Frameworks: Spring Boot, FastAPI, Django, Next.js, Vue, Flutter e Tailwind. Dados: PostgreSQL, MongoDB, Redis, Supabase e Firebase. Infra: Docker, Linux, Nginx, Cloudflare, GitHub Actions, Proxmox e n8n. IoT e IA: Arduino, ESP32 e scikit-learn."/>
 
 <br>
 
 ## 📊 GitHub
 
 <div align="center">
-  <img width="70%" src="./assets/linguagens.gif" alt="Linguagens mais usadas: TypeScript 36%, Java 34%, Python 11%, CSS 7%, JavaScript 4%, C++ 4%, HTML 2%, Outras 3%"/>
-  <br>
-  <sub>Contado no código dos meus repositórios públicos em dez/2026</sub>
-  <br><br>
   <img width="70%" src="https://streak-stats.demolab.com?user=Luk0day&locale=pt_BR&background=0d1117&ring=4C6FFF&fire=4C6FFF&currStreakLabel=4C6FFF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e3b6f&hide_border=true"/>
 </div>
 
